@@ -34,6 +34,7 @@ window.PLACES = [
     tag: "Landmark Kota",
     address: "Jl. Pangurakan No. 1, Ngupasan, Gondomanan, Kota Yogyakarta",
     aliases: ["titik nol", "nol km", "nol kilometer", "0 km", "titik 0"],
+     image: ".assets/places/titik nol.jpg",
     desc: "Titik Nol Kilometer berada di persimpangan ujung selatan Malioboro. Di sekitarnya berdiri bangunan bersejarah seperti Benteng Vredeburg, Gedung Agung, Kantor Pos Besar, dan Bank Indonesia, sehingga area ini menjadi pusat kegiatan kota.",
     highlights: [
       "Dikelilingi bangunan kolonial yang ikonik",
@@ -50,6 +51,7 @@ window.PLACES = [
     tag: "Sejarah & Budaya",
     address: "Patehan, Kraton, Kota Yogyakarta",
     aliases: ["taman sari", "tamansari", "water castle", "sumur gumuling", "pasiraman"],
+     image: ".assets/places/taman sari.jpg",
     desc: "Taman Sari adalah bekas taman dan tempat peristirahatan keluarga Keraton yang dibangun pada masa Sultan Hamengkubuwono I pada abad ke-18. Kompleksnya mencakup kolam pemandian, lorong, dan bangunan bertingkat, dan kini dikelilingi permukiman warga yang menjadi kampung wisata.",
     highlights: [
       "Kolam pemandian (Umbul Binangun) dengan arsitektur klasik",
