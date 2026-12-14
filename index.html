@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TAYO – Tanya-Tanya Yogyakarta</title>
+  <meta name="description" content="TAYO (Tanya-Tanya Yogyakarta): asisten tanya jawab seputar wisata, budaya, sejarah, dan kuliner Provinsi Daerah Istimewa Yogyakarta.">
+  <link rel="icon" href="assets/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="backdrop" id="backdrop"></div>
+
+<div class="app">
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar" id="sidebar" aria-label="Menu samping">
+    <div class="brand">
+      <img src="assets/logo.jpeg" alt="Logo TAYO" class="brand-logo">
+      <div>
+        <h1>TAYO</h1>
+        <p>Tanya-Tanya Yogyakarta</p>
+      </div>
+    </div>
+
+    <div class="about">
+      <strong>TAYO</strong> adalah asisten tanya jawab seputar Provinsi Daerah Istimewa Yogyakarta: wisata, sejarah, budaya, kuliner, dan tips perjalanan. Tulis pertanyaan Anda, TAYO akan membantu menjawab.
+    </div>
+
+    <nav class="side-section">
+      <h2>Contoh pertanyaan</h2>
+      <button class="prompt-btn" data-prompt="Apa saja tempat wisata terkenal di Yogyakarta?">
+        <span>Apa saja tempat wisata terkenal di Yogyakarta?</span>
+      </button>
+      <button class="prompt-btn" data-prompt="Ceritakan sejarah Tugu Yogyakarta">
+        <span>Ceritakan sejarah Tugu Yogyakarta</span>
+      </button>
+      <button class="prompt-btn" data-prompt="Buatkan itinerary 1 hari di Yogyakarta">
+        <span>Buatkan itinerary 1 hari di Yogyakarta</span>
+      </button>
+      <button class="prompt-btn" id="openGallerySide">
+        <span>Lihat galeri 10 tempat terkenal</span>
+      </button>
+    </nav>
+
+    <div class="tugu-deco" aria-hidden="true">
+      <img src="assets/tugu.svg" alt="">
+    </div>
+
+    <div class="side-bottom">
+      <div class="acc">
+        <button class="acc-head" aria-expanded="false" aria-controls="acc-terms">
+          <span>Ketentuan Penggunaan</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="acc-body" id="acc-terms">
+          <ul>
+            <li>TAYO adalah proyek informasi umum dan bukan sumber resmi pemerintah.</li>
+            <li>Jawaban dapat tidak lengkap atau berubah. Cek jam buka, tarif, dan kondisi terbaru ke pengelola.</li>
+            <li>Jangan memasukkan data pribadi atau data sensitif.</li>
+            <li>Foto dan nama tempat adalah milik pemiliknya masing-masing.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc">
+        <button class="acc-head" aria-expanded="false" aria-controls="acc-contact">
+          <span>Hubungi Kami</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="acc-body" id="acc-contact">
+          <a class="contact-link" href="https://wa.me/6283861719422" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.8 2.1 1.2 1 2.2 1.3 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.6.3.1.1.1.6-.1 1.2z"/></svg>
+            <span>WhatsApp: +62 838-6171-9422</span>
+          </a>
+          <a class="contact-link" href="https://www.instagram.com/frshaf_/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm5.5-2.2h.01"/></svg>
+            <span>Instagram: @frshaf_</span>
+          </a>
+        </div>
+      </div>
+
+      <a class="feedback-btn" id="feedbackBtn" href="#" target="_blank" rel="noopener">
+        <span>Sampaikan saran/masukan Anda</span>
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <p class="version">TAYO · Tanya-Tanya Yogyakarta · V1.0<br><strong>by @frshaf_</strong></p>
+    </div>
+  </aside>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main">
+    <div class="toolbar" role="toolbar" aria-label="Alat">
+      <button class="icon-btn" id="toggleSidebar" title="Buka/tutup menu" aria-label="Buka atau tutup menu">
+        <svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 4v16" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+      <button class="icon-btn" id="openHelp" title="Bantuan" aria-label="Bantuan">
+        <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn" id="resetChat" title="Mulai percakapan baru" aria-label="Mulai percakapan baru">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <section class="chat-card">
+      <div class="chat-scroll" id="chatScroll" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="welcome-logo"><img src="assets/logo.jpeg" alt="Logo TAYO"></div>
+          <h2>Halo, saya TAYO</h2>
+          <p>Tanya-Tanya Yogyakarta. Tanyakan apa saja tentang wisata, sejarah, budaya, dan kuliner Daerah Istimewa Yogyakarta.</p>
+          <div class="chips" id="welcomeChips">
+            <button class="chip" data-prompt="Tempat wisata terkenal di Yogyakarta">Tempat wisata terkenal</button>
+            <button class="chip" data-prompt="Sejarah Tugu Yogyakarta">Sejarah Tugu</button>
+            <button class="chip" data-prompt="Kuliner khas Yogyakarta">Kuliner khas</button>
+            <button class="chip" data-prompt="Budaya dan tradisi Yogyakarta">Budaya &amp; tradisi</button>
+            <button class="chip" data-prompt="Transportasi di Yogyakarta">Transportasi</button>
+            <button class="chip" id="openGalleryChip">Galeri foto</button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </div>
+
+      <div class="composer-wrap">
+        <form class="composer" id="composer" autocomplete="off">
+          <input type="text" id="input" placeholder="Tulis pertanyaan Anda…" aria-label="Pertanyaan Anda" maxlength="300">
+          <button type="submit" id="send" aria-label="Kirim" disabled>
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <p class="disclaimer">TAYO dapat membuat kekeliruan. Cek kembali jam buka dan tarif ke pengelola tempat. Jangan memasukkan data pribadi.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ================= MODAL: BANTUAN ================= -->
+<div class="modal" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden>
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="Tutup">×</button>
+    <h3 id="helpTitle">Cara memakai TAYO</h3>
+    <ol>
+      <li>Ketik pertanyaan di kolom bawah, lalu tekan Enter atau tombol kirim.</li>
+      <li>Atau pilih contoh pertanyaan di menu samping dan tombol cepat di halaman awal.</li>
+      <li>Sebut nama tempat (misalnya <em>Malioboro</em> atau <em>Tebing Breksi</em>) untuk melihat foto, alamat, dan tautan peta.</li>
+      <li>Tombol <strong>Galeri foto</strong> menampilkan 10 tempat terkenal.</li>
+      <li>Tombol ikon panah melingkar di atas mengulang percakapan dari awal.</li>
+    </ol>
+    <p class="muted">Topik yang tersedia: 10 tempat wisata, sejarah Yogyakarta, Tugu dan sumbu filosofis, budaya, kuliner, transportasi, itinerary, dan tips berkunjung.</p>
+  </div>
+</div>
+
+<!-- ================= MODAL: GALERI ================= -->
+<div class="modal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryTitle" hidden>
+  <div class="modal-box wide">
+    <button class="modal-close" data-close aria-label="Tutup">×</button>
+    <h3 id="galleryTitle">Galeri 10 tempat terkenal di Yogyakarta</h3>
+    <p class="muted">Pilih salah satu tempat untuk bertanya lebih lanjut.</p>
+    <div class="gallery" id="galleryGrid"></div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
