@@ -17,6 +17,7 @@ window.PLACES = [
     tag: "Belanja & Jalan Kota",
     address: "Jl. Malioboro, Sosromenduran, Gedong Tengen, Kota Yogyakarta",
     aliases: ["malioboro", "maliboro"],
+     image : "./assets/places/malioboro.jpg",
     desc: "Malioboro adalah jalan paling ikonik di Yogyakarta. Jalur ini berada di sumbu lurus antara Tugu Yogyakarta dan Keraton, dan menjadi pusat belanja, kuliner, dan jalan-jalan santai wisatawan.",
     highlights: [
       "Belanja batik, kaos, blangkon, dan aneka suvenir khas Yogyakarta",
